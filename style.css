@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 30px;
+    
+}
+.fa-bars{
+    font-size: 23px;
+}
+
+/* section 1 start */
+.section-1{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+.text{
+     width: 50%;
+     height: auto;
+     margin:50px 150px 0px 150px;
+}
+
+.para1{
+    font-size: 50px;
+}
+.para2{
+    font-size: 20px;
+}
+.freepik{
+    text-decoration: none;
+    color: rgba(56, 211, 216, 255);
+}
+.h11, .para2 , .btn1{
+    margin-top: 30px;
+}
+
+.btn1{
+    padding: 10px 50px;
+    border: none;
+    border-radius: 50px;
+    background-color:black;
+    color: white;
+}
+/* section 1 end */
+/* section 2 start */
+.section-2{
+    width: 100%;
+    height: auto;
+    display: flex;
+    text-align: center;
+}
+.box{
+     height: auto;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    
+}
+.box1{
+    background-color: black;
+}
+.box2{
+    background-color: rgba(56, 211, 216, 255);
+}
+.box3{
+    background-color: rgba(20, 185, 191, 255);
+}
+/* section 2 end */
+/* section 3 start */
+.section-3{
+    display: flex;
+   text-align: center;
+   justify-content: center;
+}
+.items{
+    width: 40%;
+}
+.fa-anchor{
+    font-size: 40px;
+    margin-top: 60px;
+}
+.about{
+    font-size: 25px;
+    margin-top: 30px;
+}
+.para{
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 600px;
+}
+.btn2{
+    background-color: white;
+    padding: 7px 21px;
+    border: 1px solid black;
+    margin: 40px 0 40px 0;
+    border-radius: 10px;
+    
+}
+/* section 3 end */
+/* section 4 start */
+.hero{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+}
+.text-1{
+    width: 50%;
+    height: auto;
+}
+
+.text-1{
+    color: white;
+    background-color: rgba(56, 211, 216, 255);
+    padding: 40px 60px ;
+}
+.btn3{
+    border: none;
+    border-radius: 50px;
+    color: rgba(56, 211, 216, 255);
+    padding: 10px 30px;
+    margin-top: 30px;
+}
+/* section 5 start */
+.services{
+    text-align: center;
+    margin: 50px 0 50px 0;
+}
+.section-5{
+   display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    
+    width: 75%;
+    margin: 0 auto 50px;
+    justify-content: center;
+    
+}
+.service {
+   min-width: 250px;
+    max-width: 300px;
+    text-align: center;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+.icons {
+    background-color: rgba(56, 211, 216, 255);
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 40px;
+    color: white;
+}
+.heading4 {
+    margin: 20px;
+}
+.link-div {
+    text-align: center;
+    margin-bottom: 60px;
+    border-color: rgba(56, 211, 216, 255);
+    padding: 10px 30px;
+}
+.link2{
+    background-color: white;
+    padding: 7px 30px;
+    border: 1px solid rgba(56, 211, 216, 255);;
+}
+/* section 5 end */
+/* section 6 start */
+.section-6{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+.section-6-2{
+    width: 50%;
+    height: auto;
+}
+.section-6-text{
+    background-color: rgb(237, 233, 233);
+    padding: 40px 60px;
+}
+.btn5{
+    text-decoration: none;
+    padding: 10px 30px;
+    background-color: rgba(56, 211, 216, 255);
+    color: white;
+    border-radius: 50px;
+}
+/* section 6 end */
+/* section 7 start */
+.section-7 {
+    color: white;
+    background-color: #4ecdc4;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+}
+.btn6{
+    color: rgba(56, 211, 216, 255);
+    padding: 7px 30px;
+    border: none;
+    border-radius: 50px;
+}
+/* section 7 end */
+/* section 8 start */
+.section-8{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 30px;
+}
+.section-8-1{
+    text-align: center;
+
+}
+.btn7{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 200px;
+}
+.btn77{
+    color: white;
+    background-color: black;
+    border: none;
+    padding: 7px 30px;
+}
+/* section 8 end */
+
+/* footer */
+.footer {
+    text-align: center;
+    color: white;
+    background-color: black;
+    padding: 15px ;
+    text-decoration: none;
+}
+.Designed{
+    text-decoration: none;
+    color: #4ecdc4;;
+}
+/* footer end */
+
+/* media query */
+
+@media Screen and (max-width: 1200px) {
+    /* section 1 start */
+  .btn1{
+    margin-bottom: 10px;
+  }
+}
+@media screen and (max-width:982px) {
+    /* section 1 start */
+    .para1{
+        font-size: 45px;
+    }
+    .para2{
+        font-size: 15px;
+    }
+    .img1{
+        height: 90%;
+        width: 90%;
+    }
+}
+@media screen and (max-width:768px) {
+    /* section 1 start */
+    .img1{
+        display: none;
+    }
+    .text{
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    /* section 2 start */
+    .section-2{
+        flex-wrap: wrap;
+    }
+    .box{
+        padding: 15px;
+    }
+    /* section 3 start */
+    .items{
+        width: 60%;
+    }
+    .fa-anchor{
+        font-size: 30px;
+        margin-top: 40px;
+    }
+
+    /* section 4 start */
+    .heroImage{
+        display: none;
+    }
+    .text-1{
+        width: 100%;
+        /* text-align: center; */
+        padding-left: 20px;
+        line-height: 1.3;
+    }
+
+    /* section 6 start */
+    .img33{
+        display: none;
+    }
+    .section-6-2{
+        width: 100%;
+    }
+    .section-6-text{
+        
+        padding-left: 20px;
+
+    }
+
+}
+@media screen and (max-width:576px) {
+    .para1{
+        font-size: 35px;
+    }
+    .para2{
+        font-size: 15px;
+    }
+    /* section 3 start */
+    .items{
+        width: 80%;
+    }
+    .para{
+    line-height: 1.4;
+   }
+   .section-6-text{
+    line-height: 1.4;
+   }
+}
+
+@media screen and (max-width:306px) {
+    .btn7{
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width:280px) {
+   .items{
+    width: 100%;
+    
+   }
+   .section-7-2{
+    line-height: 1.2;
+    
+   }
+   .header{
+    margin: 15px;
+   }
+   
+}
